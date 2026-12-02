@@ -1,0 +1,58 @@
+TURTLE SYSTEM V2 - DIAGNOSTICS REPORT
+================================================
+Price candles: 1,557
+Price date range: 2020-01-02 to 2025-12-31
+Completed trades analysed: 37
+
+OVERALL TRADE PERFORMANCE
+------------------------------------------------
+Wins: 10
+Losses: 27
+Win rate: 27.03%
+Net P&L: $-385.26
+Gross profit: $539.93
+Gross loss: $925.19
+Profit factor: 0.584
+Average trade P&L: $-10.41
+Average holding bars: 22.84
+Average MFE: 221.9 pips
+Average MAE: 129.4 pips
+Maximum consecutive losing trades: 5
+Maximum consecutive winning trades: 2
+
+EQUITY DRAWDOWN (DAILY CLOSE MARK-TO-MARKET)
+------------------------------------------------
+Maximum drawdown: $-661.62
+Maximum drawdown percentage: -6.51%
+
+PERFORMANCE BY DIRECTION
+------------------------------------------------
+DIRECTION  TRADES  WINS  LOSSES  WIN_RATE_PCT     NET_PNL    AVG_PNL  PROFIT_FACTOR  AVG_HOLDING_BARS  AVG_MFE_PIPS  AVG_MAE_PIPS  AVG_ENTRY_ATR_PIPS
+      BUY      16     5      11     31.250000  -20.387218  -1.274201       0.945120         26.125000    272.025000    127.337500           84.366754
+     SELL      21     5      16     23.809524 -364.873383 -17.374923       0.341031         20.333333    183.695238    130.919048           77.528648
+
+PERFORMANCE BY EXIT REASON
+------------------------------------------------
+  EXIT_REASON  TRADES  WINS  LOSSES  WIN_RATE_PCT     NET_PNL    AVG_PNL  PROFIT_FACTOR  AVG_HOLDING_BARS  AVG_MFE_PIPS  AVG_MAE_PIPS  AVG_ENTRY_ATR_PIPS
+  20 DAY EXIT      17    10       7     58.823529  469.380000  27.610588       7.653154         35.588235    381.394118     77.076471           82.790145
+SAME DAY STOP       4     0       4      0.000000 -179.212049 -44.803012       0.000000          1.000000     31.725000    196.400000           88.998570
+    STOP LOSS      16     0      16      0.000000 -675.428551 -42.214284       0.000000         14.750000     99.962500    168.175000           75.908932
+
+PERFORMANCE BY EXIT YEAR
+------------------------------------------------
+ EXIT_YEAR  TRADES  WINS  LOSSES  WIN_RATE_PCT     NET_PNL    AVG_PNL  PROFIT_FACTOR  AVG_HOLDING_BARS  AVG_MFE_PIPS  AVG_MAE_PIPS  AVG_ENTRY_ATR_PIPS
+      2020       3     1       2     33.333333   39.990445  13.330148       1.551672         28.333333    324.633333    170.966667           96.703823
+      2021       7     2       5     28.571429    9.167177   1.309597       1.078978         27.142857    203.300000     80.657143           63.908387
+      2022       9     2       7     22.222222 -237.605676 -26.400631       0.092227         14.777778    187.388889    174.933333           94.508213
+      2023       6     2       4     33.333333  -61.713332 -10.285555       0.490197         24.500000    248.833333    107.883333           91.686455
+      2024       7     1       6     14.285714 -241.031689 -34.433098       0.080564         17.285714     95.900000    133.128571           62.621208
+      2025       5     2       3     40.000000  105.932475  21.186495       2.155490         33.800000    392.440000    111.120000           80.291676
+
+IMPORTANT INTERPRETATION LIMITS
+------------------------------------------------
+1. MFE/MAE use daily HIGH/LOW from entry date through exit date, inclusive.
+2. Daily OHLC cannot reveal the intraday order of the high and low.
+3. Entry-day MFE/MAE can be overstated if the extreme occurred before the entry fill.
+4. This report diagnoses the existing trade list; it does not retest or optimize the strategy.
+5. The approximate R values use 2 x entry ATR as initial stop distance.
+6. Results remain dependent on the original backtest's execution and cost assumptions.

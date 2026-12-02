@@ -1,0 +1,17 @@
+Turtle Strategy — Initial Specification
+
+Parameter             | Initial Selection
+----------------------|-----------------------------
+Strategy              | Turtle System 2
+Market                | EUR/USD
+Timeframe             | Daily (D1)
+Entry                 | 55-day breakout
+Volatility Calculation| 20-day Wilder ATR
+Initial Stop Loss     | 2N
+Take Profit           | No fixed target
+Exit                  | 20-day opposite channel
+Pyramiding            | Every 0.5N, maximum 4 units
+Direction             | Long and short
+Execution             | Historical simulation
+
+EUR/USD is our proposed initial test instrument, not the original multi-futures portfolio.

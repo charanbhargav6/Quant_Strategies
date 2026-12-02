@@ -1,0 +1,29 @@
+TURTLE SYSTEM 2 - ENTRY AND EXIT RULES
+
+1. Instrument: EUR/USD
+2. Timeframe: Daily (D1)
+3. Entry period: 55 days
+4. Exit period: 20 days
+5. ATR period: 20 days
+
+BUY ENTRY:
+Price breaks above the previous 55-day high.
+
+SELL ENTRY:
+Price breaks below the previous 55-day low.
+
+BUY EXIT:
+Price breaks below the previous 20-day low.
+
+SELL EXIT:
+Price breaks above the previous 20-day high.
+
+INITIAL STOP:
+2 x ATR (2N).
+
+POSITION SIZING:
+Calculate position size using the predefined risk limit.
+
+IMPORTANT:
+Use previous completed candles for channel calculations.
+Account for spread, slippage and trading costs.
